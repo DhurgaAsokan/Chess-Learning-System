@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --surface-white: #FFFFFF;
+    --surface-tint: #F8FAFC;
+    --surface-blue-tint: #EFF6FF;
+    --blue-deep: #0B2545;
+    --blue-primary: #133C73;
+    --blue-accent: #1E40AF;
+    --gold: #D4AF37;
+    --gold-deep: #B58927;
+  }
+
+  html, body {
+    font-family: var(--font-body);
+    background-color: #FFFFFF;
+    color: #0B2545;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.km-canvas-bg {
+  background-color: #FFFFFF;
+  background-image:
+    radial-gradient(ellipse 80% 42% at 50% 0%, rgba(19, 60, 115, 0.05), transparent 65%);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #133C73;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
